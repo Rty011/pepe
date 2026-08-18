@@ -6,7 +6,7 @@ load_dotenv()
 
 DEBUG = os.getenv("DEBUG", "False").lower() == "true"
 
-SECRET_KEY = os.getenv("SECRET_KEY")
+SECRET_KEY = os.getenv("SECRET_KEY", "django-insecure-production-key-change-me")
 
 ALLOWED_HOSTS = [
     h.strip()
